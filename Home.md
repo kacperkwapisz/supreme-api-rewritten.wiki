@@ -1,1 +1,7 @@
 Welcome to the supreme-api-rewritten wiki!
+
+Here you can find the documentation on each function provided by the API. Check out [Docs](https://github.com/kacperkwapisz/supreme-api-rewritten/wiki/Docs)
+
+Please consider donating [here](https://paypal.me/k4p1).
+
+Currently working on Supreme Notifier that supports Discord Webhook. Stay tuned!
